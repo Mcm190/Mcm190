@@ -1,6 +1,4 @@
 ### Mcm190 
 
-Independent developer
-
-**1900XD** on PlayStore
+**1900XD** on PlayStore and RecompLauncher, Mcm190 on Github and Discord
 
